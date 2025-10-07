@@ -1,0 +1,14 @@
+.imglado{
+    border-radius: 20px;
+}
+
+.fundoTop{
+    background-color: #FF4500;
+}
+
+.fundo {
+    background-color: black;
+}
+body{
+    background: url(img/death\ note\ GIF.gif)repeat-x;
+}
